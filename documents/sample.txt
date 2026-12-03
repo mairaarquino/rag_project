@@ -1,0 +1,26 @@
+
+A arquitetura de software é a organização fundamental de um sistema,
+incluindo seus componentes, suas responsabilidades e as relações entre eles.
+
+Clean Architecture é uma abordagem arquitetural que busca separar
+as regras de negócio dos detalhes de implementação.
+
+O princípio da inversão de dependência estabelece que módulos de alto
+nível não devem depender diretamente de módulos de baixo nível.
+Ambos devem depender de abstrações.
+
+O PostgreSQL é um sistema gerenciador de banco de dados relacional.
+Ele permite armazenar dados estruturados e realizar consultas utilizando SQL.
+
+Embeddings são representações numéricas de informações.
+Em aplicações de inteligência artificial, são utilizados para representar
+semanticamente textos e permitir buscas por similaridade.
+
+RAG significa Retrieval-Augmented Generation.
+É uma arquitetura que combina recuperação de informações com geração
+de respostas por modelos de linguagem.
+
+Em um sistema RAG, os documentos são divididos em chunks,
+convertidos em embeddings e armazenados em um banco vetorial.
+Quando uma pergunta é realizada, o sistema recupera os trechos relevantes
+e os fornece ao modelo de linguagem como contexto.
